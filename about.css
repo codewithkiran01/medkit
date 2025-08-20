@@ -1,0 +1,292 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Open Sans';
+}
+
+header {
+  height: 600px;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.062)), url("img/med-bg.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  background-color: rgba(227, 227, 227, 0.799);
+  height: 70px;
+}
+.logo {
+  font-weight: 900;
+}
+.nav-bar ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+.nav-bar a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  color: black;
+}
+.nav-btn {
+  color: white;
+  font-size: 14px;
+  border: none;
+  border-radius: 20px;
+  background-color: rgb(254, 95, 85);
+  padding: 10px 15px;
+  font-size: 20px;
+  font-weight: 400;
+}
+.nav-btn:hover {
+  background-color: transparent;
+  border: 2px solid rgb(254, 95, 85);
+  color: rgb(254, 95, 85);
+}
+/* herosection of second/about page starts here  */
+.hero-sec-wrapper {
+  width: 500px;
+  padding: 10px 0px 20px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+ 
+}
+.tag {
+  font-size: 20px;
+  font-weight: 400;
+  color: rgb(254, 95, 85);
+}
+.hero-sec-heading {
+  font-size: 50px;
+  text-transform: capitalize;
+  
+}
+.hero-sec-heading strong {
+  color: rgb(254, 95, 85);
+}
+.main-para {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.6;
+  
+}
+.main-btn {
+  padding: 10px 15px;
+  border-radius: 50px;
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  background-color: rgb(254, 95, 85);
+  border: none;
+  width: 250px;
+}
+.main-btn:hover {
+  background-color: transparent;
+  color: rgb(254, 95, 85);
+  border: 2px solid rgb(254, 95, 85);
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  transform: scale(1.05);
+}
+/* doctors cards section starts here  */
+
+.card-wraper{
+  display: grid;
+  grid-template-columns: repeat(3,250px);
+  grid-template-rows: repeat(2, 350px);
+ gap: 50px;
+  text-align: center;
+  justify-content: center;
+  /* height: 950px; */
+}
+.doctor-cards{
+    height: 900px;
+}
+.doctor-cards h2{
+  font-size: 40px;
+  /* font-family: sans-serif; */
+  color: rgb(40, 80, 160);
+  text-align: center;
+  margin: 20px 0px 20px 0px;
+}
+.card-wraper-h2{
+    margin: 15px;
+    font-size: 30px;
+    text-align: center;
+}
+
+.cards{
+    padding: 10px;
+    width: 250px;
+    height: 350px;
+    background-color: #fafafa;
+    margin-bottom: 20px;border-radius: 10px;
+   
+}
+.cards:hover{
+    transform: scale(1.05); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fafafa;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.5);
+  
+}
+.card-1-img img{
+    border-radius: 10px;
+}
+.card-1-img{
+    margin-bottom: 30px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+.cards h2{
+    text-align: center;
+    font-size: 25px;
+  
+}
+.cards p{
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+/* testimonials starts here  */
+
+.testimonials-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 250px);
+  grid-template-rows: repeat(1, 200px);
+  justify-content: center;
+  column-gap: 30px;
+  row-gap: 30px;
+  
+}
+
+.testimonials {
+  background-color: #f5f5f5;
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.048)), url(img/istockphoto-2176243886-612x612\ -\ Copy.webp), no-repeat center center;
+}
+
+.testimonials h2 {
+  font-size: 40px;
+  color: rgb(40, 80, 160);
+  margin-bottom: 40px;
+  /* font-family: sans-serif; */
+}
+
+.testimonial-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  padding: 20px;
+  margin: 10px;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.patient-info{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 10px;
+}
+.patients-img{
+  border-radius: 100px;
+  width: 50px;
+  height: 50px;
+}
+.testimonial-card:hover{
+     transform: scale(1.05); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fafafa;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* footer starts here  */
+
+.footer-wrapper{
+  display: grid;
+  grid-template-columns: repeat(4, 250px);
+  /* align-items: center; */
+  padding-top: 30px;
+  justify-content: space-around;
+  background-color: rgb(158, 158, 158);
+  height: 400px;
+   background-image: linear-gradient(rgba(0, 0, 0, 0.064)), url("img/footer-bg\ -\ Copy.jpg");
+  background-size: cover;
+  background-attachment: scroll;
+}
+
+.first-footer-content{
+  line-height: 1.6;
+  color: rgb(40, 80, 160);
+}
+.first-footer-content h2{
+   font-size: 40px;
+   color: rgb(40, 80, 160);
+}
+.second-footer-content {
+   line-height: 1.6;
+  color: rgb(40, 80, 160);
+}
+.second-footer-content h2{
+   font-size: 40px;
+   color: rgb(40, 80, 160);
+}
+.second-footer-content li{
+  list-style: none;
+}
+.second-footer-content a{
+text-decoration: none;
+line-height: 1.6;
+color: rgb(40, 80, 160);
+}
+.third-footer-content{
+   line-height: 1.6;
+  color: rgb(40, 80, 160);
+}
+.third-footer-content h2{
+   font-size: 40px;
+   color: rgb(40, 80, 160);
+}
+.third-footer-content li{
+  list-style: none;
+}
+.third-footer-content a{
+text-decoration: none;
+line-height: 1.6;
+color:rgb(40, 80, 160);
+}
+.fourth-footer-content{
+   line-height: 1.6;
+  color: rgb(40, 80, 160);
+}
+.fourth-footer-content h2{
+   font-size: 40px;
+   /* padding-top: 50px; */
+   color:rgb(40, 80, 160);
+}
+.fourth-footer-content li{
+  list-style: none;
+}
+.fourth-footer-content a{
+text-decoration: none;
+line-height: 1.6;
+/* color: white; */
+}
+.fourth-footer-content span{
+  color:rgb(40, 80, 160);
+  font-size: 32px;
+  padding-right: 10px;
+}

@@ -1,0 +1,317 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans";
+}
+
+header {
+  height: 600px;
+  background-image: linear-gradient(
+      rgba(53, 53, 53, 0.256),
+      rgba(255, 255, 255, 0.155)
+    ),
+    url("img/bg_3.jpg\ -\ Copy.webp");
+
+  background-size: cover;
+  background-position: center;
+  /* background-attachment: fixed; */
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  background-color: rgba(227, 227, 227, 0.799);
+  height: 70px;
+}
+.logo {
+  font-weight: 900;
+}
+.nav-bar ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+.nav-bar a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  color: black;
+}
+.nav-btn {
+  color: white;
+  font-size: 14px;
+  border: none;
+  border-radius: 20px;
+  background-color: rgb(254, 95, 85);
+  padding: 10px 15px;
+  font-size: 20px;
+  font-weight: 400;
+}
+.nav-btn:hover {
+  background-color: transparent;
+  border: 2px solid rgb(254, 95, 85);
+  color: rgb(254, 95, 85);
+}
+/* herosection of second/about page starts here  */
+.hero-sec-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+.hero-sec {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.tag {
+  font-size: 20px;
+  font-weight: 400;
+  color: rgb(254, 95, 85);
+}
+.hero-sec-heading {
+  font-size: 50px;
+  text-transform: capitalize;
+  text-align: center;
+}
+.hero-sec-heading strong {
+  color: rgb(254, 95, 85);
+}
+.main-para {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.6;
+  text-align: center;
+}
+.main-btn {
+  padding: 10px 15px;
+  border-radius: 50px;
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  background-color: rgb(254, 95, 85);
+  border: none;
+  width: 250px;
+}
+.main-btn:hover {
+  background-color: transparent;
+  color: rgb(254, 95, 85);
+  border: 2px solid rgb(254, 95, 85);
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  transform: scale(1.05);
+}
+
+/* departments section starts here  */
+
+.department-cards {
+  background: linear-gradient(rgba(255, 255, 255, 0.158)),
+    url(img/istockphoto-2176243886-612x612\ -\ Copy.webp) center center/ cover;
+  height: 800px;
+}
+.department-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 300px);
+  grid-template-rows: repeat(2, 300px);
+  gap: 20px;
+  justify-content: space-around;
+}
+.card-wraper-h2 {
+  color: white;
+  font-size: 40px;
+  text-align: center;
+  padding: 30px 0px;
+}
+.card-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 45px;
+  background-color: rgb(248, 249, 250);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.card-2 i {
+  font-size: 50px;
+  font-weight: 600;
+}
+
+.card-2 p {
+  color: rgb(158, 158, 158);
+  text-align: center;
+}
+.card-2:hover {
+  color: white;
+  background-color: rgb(40, 80, 160);
+}
+/* facilities section starts here  */
+.facilities-wrapper {
+  display: flex;
+  align-items: center;
+  height: 500px;
+  gap: 30px;
+}
+.img-container {
+  /* width: 500px; */
+  height: 500px;
+}
+.facilities-container {
+  line-height: 1.7;
+}
+
+
+
+/* consultation form starts here  */
+.consultation-form-section {
+  height: 840px;
+  padding: 20px;
+}
+.consultation-form-content-wrapper {
+  display: flex;
+}
+.form-wraper {
+  background-color: white;
+}
+/* .form-wraper h2 {
+  text-align: center;
+  padding: 40px 0px 20px 0px;
+} */
+.consultation-form {
+  padding-left: 50px;
+
+  background-color: white;
+  width: 406px;
+  padding: 40px;
+  border-radius: 30px;
+  height: 100%;
+}
+.consultation-form-section>h2{
+  text-align: center;
+  font-size: 40px;
+  color: rgb(40, 80, 160);
+  padding: 20px 0px;
+}
+.consultation-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.consultation-form input,
+.consultation-form select {
+  padding: 15px 20px;
+  font-size: 16px;
+  border-radius: 50px;
+  border: 1px solid #e0e0e0;
+  outline: none;
+}
+.form-btn {
+  padding: 15px 20px;
+  background-color: rgb(254, 95, 85);
+  color: white;
+  border-radius: 50px;
+  border: none;
+  font-size: 16px;
+  font-weight: 400;
+}
+.form-btn:hover {
+  background-color: transparent;
+  border: 2px solid rgb(254, 95, 85);
+  color: rgb(254, 95, 85);
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  transform: scale(1.05);
+}
+.img-form img {
+  height: 100%;
+  width: 640px;
+  margin-left: 50px;
+  border-radius: 10px;
+}
+/* consultation-form ends here  */
+
+/* footer starts here  */
+.footer-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 250px);
+  /* align-items: center; */
+  padding-top: 30px;
+  justify-content: space-around;
+  background-color: rgb(158, 158, 158);
+  height: 400px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.064)),
+    url("img/footer-bg\ -\ Copy.jpg");
+  background-size: cover;
+  background-attachment: scroll;
+}
+
+.first-footer-content {
+  line-height: 1.6;
+  color: rgb(40, 80, 160);
+}
+.first-footer-content h2 {
+  font-size: 40px;
+  color: rgb(40, 80, 160);
+}
+.second-footer-content {
+  line-height: 1.6;
+  color: rgb(40, 80, 160);
+}
+.second-footer-content h2 {
+  font-size: 40px;
+  color: rgb(40, 80, 160);
+}
+.second-footer-content li {
+  list-style: none;
+}
+.second-footer-content a {
+  text-decoration: none;
+  line-height: 1.6;
+  color: rgb(40, 80, 160);
+}
+.third-footer-content {
+  line-height: 1.6;
+  color: rgb(40, 80, 160);
+}
+.third-footer-content h2 {
+  font-size: 40px;
+  color: rgb(40, 80, 160);
+}
+.third-footer-content li {
+  list-style: none;
+}
+.third-footer-content a {
+  text-decoration: none;
+  line-height: 1.6;
+  color: rgb(40, 80, 160);
+}
+.fourth-footer-content {
+  line-height: 1.6;
+  color: rgb(40, 80, 160);
+}
+.fourth-footer-content h2 {
+  font-size: 40px;
+  /* padding-top: 50px; */
+  color: rgb(40, 80, 160);
+}
+.fourth-footer-content li {
+  list-style: none;
+}
+.fourth-footer-content a {
+  text-decoration: none;
+  line-height: 1.6;
+  /* color: white; */
+}
+.fourth-footer-content span {
+  color: rgb(40, 80, 160);
+  font-size: 32px;
+  padding-right: 10px;
+}
